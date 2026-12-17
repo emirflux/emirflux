@@ -21,4 +21,4 @@ pip install ornitorank
 ornito audit https://your-site.com --fail-under 80
 ```
 
-**Connect:** [X (@emirfllux)](https://x.com/emirfllux) · [LinkedIn (OrnitoRank)](https://www.linkedin.com/company/ornitorank) · [team@ornitorank.me](mailto:team@ornitorank.me)
+**Connect:** [X (@emirflux)](https://x.com/emirflux) · [LinkedIn (OrnitoRank)](https://www.linkedin.com/company/ornitorank) · [team@ornitorank.me](mailto:team@ornitorank.me)
